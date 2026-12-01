@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:33:59+02:00",
+  "generatedAt": "2026-12-02T00:43:28+02:00",
   "sources": [
     {
       "id": "main-university-calendar",
@@ -677,6 +677,14 @@
     {
       "id": "calendar-juristische-fakultat-forum-junge-rechtswissenschaft",
       "name": "Juristische Fakultät, Forum Junge Rechtswissenschaft",
+      "type": "html",
+      "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
+      "selectable": true,
+      "hostLogo": "assets/source-logos/university-tuebingen.svg"
+    },
+    {
+      "id": "calendar-weltethos-institut-tubingen-aktionsgemeinschaft-soziale-marktwir",
+      "name": "Weltethos-Institut Tübingen, Aktionsgemeinschaft Soziale Marktwirtschaft e.V.",
       "type": "html",
       "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
       "selectable": true,
