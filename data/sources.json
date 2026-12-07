@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:35:55+02:00",
+  "generatedAt": "2026-12-07T17:31:02+02:00",
   "sources": [
     {
       "id": "main-university-calendar",
@@ -685,6 +685,14 @@
     {
       "id": "calendar-weltethos-institut-tubingen-aktionsgemeinschaft-soziale-marktwir",
       "name": "Weltethos-Institut Tübingen, Aktionsgemeinschaft Soziale Marktwirtschaft e.V.",
+      "type": "html",
+      "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
+      "selectable": true,
+      "hostLogo": "assets/source-logos/university-tuebingen.svg"
+    },
+    {
+      "id": "calendar-izew-sigel",
+      "name": "IZEW, SIGEL",
       "type": "html",
       "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
       "selectable": true,
