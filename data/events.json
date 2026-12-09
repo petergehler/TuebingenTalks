@@ -1,192 +1,7 @@
 {
-  "version": "2026-12-08T17:33:41+02:00",
-  "generatedAt": "2026-12-08T17:33:41+02:00",
+  "version": "2026-12-09T19:57:53+02:00",
+  "generatedAt": "2026-12-09T19:57:53+02:00",
   "events": [
-    {
-      "id": "calendar-weltethos-institut-tubingen-aktionsgemeinschaft-soziale-marktwir-a3b3f0f33174",
-      "title": "Verleihung der Alfred Müller-Armack Verdienstmedaille",
-      "speaker": "",
-      "abstract": "Die Aktionsgemeinschaft Soziale Marktwirtschaft e.V. hat im Verbund mit dem Weltethos-Institut die große Ehre, am Dienstag, 8. Dezember 2026 die…",
-      "sourceId": "calendar-weltethos-institut-tubingen-aktionsgemeinschaft-soziale-marktwir",
-      "sourceName": "Weltethos-Institut Tübingen, Aktionsgemeinschaft Soziale Marktwirtschaft e.V.",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/verleihung-der-alfred-mueller-armack-verdienstmedaille/",
-      "start": "2026-12-08T18:00:00+02:00",
-      "end": "2026-12-08T19:00:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Weltethos-Institut, Hintere Grabenstraße 26",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/verleihung-der-alfred-mueller-armack-verdienstmedaille/",
-      "topics": [
-        "AI & ML"
-      ],
-      "hostLogo": "assets/source-logos/university-tuebingen.svg",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "studium-generale-9c820fe85ff3",
-      "title": "Der Wert der Wissenschaften im Zeitalter von KI",
-      "speaker": "Dr. Jaqueline Bellon, Internationales Zentrum für Ethik in den Wissenschaften (IZEW), Universität Tübingen",
-      "abstract": "Wertvolles Wissen?! Zur Vielfalt des Wissens für Nachhaltige Entwicklung",
-      "sourceId": "studium-generale",
-      "sourceName": "Studium Generale",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/im-dialog/studium-generale/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/der-wert-der-wissenschaften-im-zeitalter-von-ki/",
-      "start": "2026-12-08T18:15:00+02:00",
-      "end": "2026-12-08T19:15:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Hörsaal 21, Kupferbau, Hölderlinstr. 5",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/der-wert-der-wissenschaften-im-zeitalter-von-ki/",
-      "topics": [
-        "Public Lecture"
-      ],
-      "hostLogo": "assets/source-logos/studium-generale.webp",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "calendar-juristische-fakultat-forum-junge-rechtswissenschaft-ecc6e0e0ae38",
-      "title": "Das maschinenlesbare, digitaltaugliche Gesetz",
-      "speaker": "Dr. Martin Meier, Universität Jena",
-      "abstract": "Vorträge im Rahmen des Forums Junge Rechtswissenschaft",
-      "sourceId": "calendar-juristische-fakultat-forum-junge-rechtswissenschaft",
-      "sourceName": "Juristische Fakultät, Forum Junge Rechtswissenschaft",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/das-maschinenlesbare-digitaltaugliche-gesetz-1/",
-      "start": "2026-12-08T18:15:00+02:00",
-      "end": "2026-12-08T19:15:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Raum 236, Neue Aula, Geschwister-Scholl-Platz",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/das-maschinenlesbare-digitaltaugliche-gesetz-1/",
-      "topics": [
-        "Public Lecture"
-      ],
-      "hostLogo": "assets/source-logos/university-tuebingen.svg",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "studium-generale-fea1785d3f70",
-      "title": "Katholiken und Katholikinnen im Nationalsozialismus. Mit Seitenblicken auf Faschismus und Kirche(n) im 20. Jahrhundert",
-      "speaker": "Prof. Dr. Andreas Holzem, Kath.-Theol. Fakultät, Universität Tübingen",
-      "abstract": "Rechtsextremismus und Religionen",
-      "sourceId": "studium-generale",
-      "sourceName": "Studium Generale",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/im-dialog/studium-generale/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/katholiken-und-katholikinnen-im-nationalsozialismus-mit-seitenblicken-auf-faschismus-und-kirchen-im-20-jahrhundert/",
-      "start": "2026-12-08T18:15:00+02:00",
-      "end": "2026-12-08T19:15:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/katholiken-und-katholikinnen-im-nationalsozialismus-mit-seitenblicken-auf-faschismus-und-kirchen-im-20-jahrhundert/",
-      "topics": [
-        "Public Lecture"
-      ],
-      "hostLogo": "assets/source-logos/studium-generale.webp",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie-5ebdb0f24630",
-      "title": "Recht als Grundlage für sozialen Frieden",
-      "speaker": "Prof. Dr. Wiebke Meinhold, Universität Tübingen",
-      "abstract": "Vorlesungsreihe \"Vom Wert der Wissenschaft im Alten Orient\" Wissenschaft fragt danach, wie Dinge wirklich sind. Diese Frage beschäftigt Menschen nicht erst seit der Neuzeit, sondern nachweislich so lang wie…",
-      "sourceId": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie",
-      "sourceName": "Philosophische Fakultät, Institut für die Kulturen des Alten Orients",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/recht-als-grundlage-fuer-sozialen-frieden/",
-      "start": "2026-12-09T10:15:00+02:00",
-      "end": "2026-12-09T11:15:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Schloss Hohentübingen, Burgsteige 11, Aufgang Uhrenturm, Raum 136",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/recht-als-grundlage-fuer-sozialen-frieden/",
-      "topics": [
-        "Public Lecture"
-      ],
-      "hostLogo": "assets/source-logos/university-tuebingen.svg",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "calendar-philosophische-fakultat-seminar-fur-alte-geschichte-2b5a40d2b4a1",
-      "title": "The End of Ancient Civilisation? Arab East and Germanic West Compared",
-      "speaker": "Prof. Dr. Bryan Ward-Perkins, Oxford",
-      "abstract": "Ein öffentlicher Vortrag in englischer Sprache, organisiert vom Seminar für Alte Geschichte und dem Institut für Klassische Archäologie im Rahmen des…",
-      "sourceId": "calendar-philosophische-fakultat-seminar-fur-alte-geschichte",
-      "sourceName": "Philosophische Fakultät, Seminar für Alte Geschichte",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/the-end-of-ancient-civilisation-arab-east-and-germanic-west-compared/",
-      "start": "2026-12-09T18:15:00+02:00",
-      "end": "2026-12-09T19:15:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Ernst von Sieglin Hörsaal, Schloss Hohentübingen, Burgsteige 11",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/the-end-of-ancient-civilisation-arab-east-and-germanic-west-compared/",
-      "topics": [
-        "Public Lecture"
-      ],
-      "hostLogo": "assets/source-logos/university-tuebingen.svg",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "studium-generale-74f6fcef82d5",
-      "title": "Bukarest",
-      "speaker": "Cristian Cercel, Tübingen",
-      "abstract": "Eastern Cityscapes. Von der Ostsee bis zum Mittelmeer",
-      "sourceId": "studium-generale",
-      "sourceName": "Studium Generale",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/im-dialog/studium-generale/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/bukarest/",
-      "start": "2026-12-09T18:15:00+02:00",
-      "end": "2026-12-09T19:15:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Hörsaal 25, Kupferbau, Hölderlinstr. 5",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/bukarest/",
-      "topics": [
-        "Public Lecture"
-      ],
-      "hostLogo": "assets/source-logos/studium-generale.webp",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "college-of-fellows-5776f821801b",
-      "title": "Is the Law Faking? On the culture of legal lies and other legal truths",
-      "speaker": "Dr. Hans Lind",
-      "abstract": "CoF Lecture Series From the Talmudic tradition over Roman law to Islamic law, counterfactuals have populated legal history – and still prevail. While Bentham has…",
-      "sourceId": "college-of-fellows",
-      "sourceName": "College of Fellows",
-      "sourceUrl": "https://uni-tuebingen.de/forschung/zentren-und-institute/college-of-fellows/events/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/is-the-law-faking-on-the-culture-of-legal-lies-and-other-legal-truths/",
-      "start": "2026-12-09T18:30:00+02:00",
-      "end": "2026-12-09T19:30:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Villa Köstlin, Rümelinstr. 27",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/is-the-law-faking-on-the-culture-of-legal-lies-and-other-legal-truths/",
-      "topics": [
-        "AI & ML",
-        "Law & Society"
-      ],
-      "hostLogo": "assets/source-logos/university-tuebingen.svg",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
     {
       "id": "calendar-katholisch-theologische-fakultat-bb6c6e54623b",
       "title": "Zugang jesuitische Spiritualität",
@@ -207,8 +22,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:44+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-institut-fur-klassische-archaologie-seminar-fur-alte-geschichte-becd0a0424d2",
@@ -230,8 +45,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:16+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:44+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-c596150d0982",
@@ -253,8 +68,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:44+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "college-of-fellows-10c40139873e",
@@ -276,8 +91,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:44+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-izew-sigel-e4a117af14a5",
@@ -299,8 +114,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:44+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-514640603284",
@@ -322,8 +137,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:44+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-botanischer-garten-tubingen-ee04c54b64a2",
@@ -345,8 +160,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:44+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-c526a97f49c6",
@@ -368,8 +183,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:45+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-e758492955e7",
@@ -392,7 +207,7 @@
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
       "scrapedAt": "2026-10-11T12:51:21+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-72a705ae64c2",
@@ -414,8 +229,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:45+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-kulturreferat-der-universitat-tubingen-fecdce5dd2c7",
@@ -438,7 +253,7 @@
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
       "scrapedAt": "2026-11-17T15:31:01+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-kulturreferat-der-universitat-tubingen-ac9b2a1d954e",
@@ -460,8 +275,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:45+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "imported-talks-bf91793d5c6d",
@@ -483,8 +298,8 @@
       ],
       "hostLogo": "assets/icon.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:41+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:52+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "studium-generale-d5d93adb9859",
@@ -506,8 +321,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:45+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-5a9492556605",
@@ -530,8 +345,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:20+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:45+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie-493f65ec3e11",
@@ -553,8 +368,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:45+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-philosophisches-seminar-c7df4313f52e",
@@ -576,8 +391,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-fa0d628ded8d",
@@ -599,8 +414,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-seminar-fur-allgemeine-rhetorik-forschun-323531c7c30c",
@@ -622,8 +437,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "college-of-fellows-da206403fbcd",
@@ -645,8 +460,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-katholisch-theologische-fakultat-9ccc46b1df1e",
@@ -668,8 +483,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-442e62593a61",
@@ -691,8 +506,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-8bf7ee2e1329",
@@ -714,8 +529,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-9274d299b2da",
@@ -737,8 +552,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-59894c1e1742",
@@ -760,8 +575,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:24+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-c3a14c1aba31",
@@ -783,8 +598,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-a21c225e6822",
@@ -806,8 +621,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-bec51dd1d044",
@@ -829,8 +644,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-22879d6a2dfc",
@@ -852,8 +667,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-8abcf1a91b1a",
@@ -875,8 +690,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:46+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-b0fa294531db",
@@ -898,8 +713,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-172fc12d950e",
@@ -921,8 +736,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-kulturreferat-der-universitat-tubingen-1a96394e642d",
@@ -944,8 +759,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-5832dd316a96",
@@ -967,8 +782,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie-70dc1045f3b5",
@@ -990,8 +805,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:27+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-08787994e107",
@@ -1013,8 +828,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-30ce0ecee10d",
@@ -1036,8 +851,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "imported-talks-f1addd94fda6",
@@ -1059,8 +874,8 @@
       ],
       "hostLogo": "assets/icon.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:41+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:52+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "studium-generale-8f3eed5fce2b",
@@ -1082,8 +897,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-8c4e7708234c",
@@ -1105,8 +920,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-f4f4475d4a63",
@@ -1128,8 +943,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:47+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie-070ebde1e223",
@@ -1151,8 +966,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-7f6e55502cc0",
@@ -1174,8 +989,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-katholisch-theologische-fakultat-c618bcfcd94f",
@@ -1197,8 +1012,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-363fa4616616",
@@ -1220,8 +1035,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-7a97609908be",
@@ -1243,8 +1058,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:31+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-88d595b33b28",
@@ -1266,8 +1081,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-6ad5b241bbd6",
@@ -1289,8 +1104,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-1f387861cd80",
@@ -1312,8 +1127,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-660e95785a1a",
@@ -1335,8 +1150,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie-97f173626b0c",
@@ -1358,8 +1173,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:49+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-1f772c97ad35",
@@ -1381,8 +1196,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-katholisch-theologische-fakultat-f9626338cfc1",
@@ -1404,8 +1219,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-9d5ef9360294",
@@ -1427,8 +1242,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-museum-der-universitat-tubingen-mut-89bc9f8b9580",
@@ -1450,8 +1265,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-b3467960f4ce",
@@ -1473,8 +1288,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:35+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-03fe9c3b61f5",
@@ -1496,8 +1311,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-a6b48307cdc6",
@@ -1519,8 +1334,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie-2ea79fd4c212",
@@ -1542,8 +1357,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "studium-generale-b57ccb4d7588",
@@ -1565,8 +1380,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "calendar-katholisch-theologische-fakultat-36bf6a15a20e",
@@ -1588,8 +1403,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:50+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "studium-generale-fa741c445f42",
@@ -1611,8 +1426,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "calendar-kulturreferat-der-universitat-tubingen-b8a4f552e87f",
@@ -1634,8 +1449,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "studium-generale-efe6715389fd",
@@ -1657,8 +1472,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "calendar-universitat-tubingen-johannes-gutenberg-universitat-mainz-univer-6d2e7f1bc745",
@@ -1680,8 +1495,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "imported-talks-a2d689e6b574",
@@ -1704,31 +1519,8 @@
       ],
       "hostLogo": "assets/icon.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:41+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
-    },
-    {
-      "id": "studium-generale-79b01f1bdf89",
-      "title": "Politischer Antisemitismus im postfaktischen Zeitalter: Formen und Ursachen in Demokratien des 21. Jahrhunderts",
-      "speaker": "Prof. Dr. Lars Rensmann, Politikwissenschaft, Universität Passau",
-      "abstract": "Rechtsextremismus und Religionen",
-      "sourceId": "studium-generale",
-      "sourceName": "Studium Generale",
-      "sourceUrl": "https://uni-tuebingen.de/universitaet/im-dialog/studium-generale/",
-      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/politischer-antisemitismus-im-postfaktischen-zeitalter-formen-und-ursachen-in-demokratien-des-21-jahrhunderts/",
-      "start": "2027-02-02T18:15:00+02:00",
-      "end": "2027-02-02T19:15:00+02:00",
-      "timezone": "Europe/Berlin",
-      "location": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
-      "registrationRequired": false,
-      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/politischer-antisemitismus-im-postfaktischen-zeitalter-formen-und-ursachen-in-demokratien-des-21-jahrhunderts/",
-      "topics": [
-        "Public Lecture"
-      ],
-      "hostLogo": "assets/source-logos/studium-generale.webp",
-      "imageUrl": "",
-      "scrapedAt": "2026-12-02T00:43:25+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:52+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "studium-generale-8636d4b874d3",
@@ -1750,8 +1542,31 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-08T17:33:39+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
+    },
+    {
+      "id": "studium-generale-79b01f1bdf89",
+      "title": "Politischer Antisemitismus im postfaktischen Zeitalter: Formen und Ursachen in Demokratien des 21. Jahrhunderts",
+      "speaker": "Prof. Dr. Lars Rensmann, Politikwissenschaft, Universität Passau",
+      "abstract": "Rechtsextremismus und Religionen",
+      "sourceId": "studium-generale",
+      "sourceName": "Studium Generale",
+      "sourceUrl": "https://uni-tuebingen.de/universitaet/im-dialog/studium-generale/",
+      "eventUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/politischer-antisemitismus-im-postfaktischen-zeitalter-formen-und-ursachen-in-demokratien-des-21-jahrhunderts/",
+      "start": "2027-02-02T18:15:00+02:00",
+      "end": "2027-02-02T19:15:00+02:00",
+      "timezone": "Europe/Berlin",
+      "location": "Hörsaal 25, Kupferbau, Hölderlinstr. 5, und Aufzeichnung",
+      "registrationRequired": false,
+      "registrationUrl": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/termindetails/article/politischer-antisemitismus-im-postfaktischen-zeitalter-formen-und-ursachen-in-demokratien-des-21-jahrhunderts/",
+      "topics": [
+        "Public Lecture"
+      ],
+      "hostLogo": "assets/source-logos/studium-generale.webp",
+      "imageUrl": "",
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "calendar-philosophische-fakultat-institut-fur-die-kulturen-des-alten-orie-0ac0a4d690f3",
@@ -1773,8 +1588,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-12-02T00:43:25+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "studium-generale-e56960f6c88e",
@@ -1796,8 +1611,8 @@
       ],
       "hostLogo": "assets/source-logos/studium-generale.webp",
       "imageUrl": "",
-      "scrapedAt": "2026-12-02T00:43:25+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "calendar-kulturreferat-der-universitat-tubingen-73237afa847f",
@@ -1819,8 +1634,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-11-30T17:33:56+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "calendar-kulturreferat-der-universitat-tubingen-d2d1535d3b9a",
@@ -1842,8 +1657,8 @@
       ],
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
-      "scrapedAt": "2026-09-18T11:01:46+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "scrapedAt": "2026-12-09T19:57:51+02:00",
+      "updatedAt": "2026-12-09T19:57:53+02:00"
     },
     {
       "id": "calendar-kulturreferat-der-universitat-tubingen-882da84bf81e",
@@ -1866,7 +1681,7 @@
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
       "scrapedAt": "2026-09-18T11:01:46+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     },
     {
       "id": "calendar-universitat-tubingen-944bd955193e",
@@ -1889,7 +1704,7 @@
       "hostLogo": "assets/source-logos/university-tuebingen.svg",
       "imageUrl": "",
       "scrapedAt": "2026-09-18T11:01:46+02:00",
-      "updatedAt": "2026-12-08T17:33:41+02:00"
+      "updatedAt": "2026-12-09T19:57:52+02:00"
     }
   ]
 }
