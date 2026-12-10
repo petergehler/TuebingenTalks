@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:57:53+02:00",
+  "generatedAt": "2026-12-10T21:45:50+02:00",
   "sources": [
     {
       "id": "main-university-calendar",
@@ -693,6 +693,22 @@
     {
       "id": "calendar-izew-sigel",
       "name": "IZEW, SIGEL",
+      "type": "html",
+      "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
+      "selectable": true,
+      "hostLogo": "assets/source-logos/university-tuebingen.svg"
+    },
+    {
+      "id": "calendar-career-service",
+      "name": "Career Service",
+      "type": "html",
+      "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
+      "selectable": true,
+      "hostLogo": "assets/source-logos/university-tuebingen.svg"
+    },
+    {
+      "id": "calendar-wirtschafts-und-sozialwissenschaftliche-fakultat-fachbereich-wir",
+      "name": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Fachbereich Wirtschaftswissenschaft",
       "type": "html",
       "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
       "selectable": true,
