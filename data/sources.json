@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:58:56+02:00",
+  "generatedAt": "2026-12-16T02:26:34+02:00",
   "sources": [
     {
       "id": "main-university-calendar",
@@ -709,6 +709,14 @@
     {
       "id": "calendar-wirtschafts-und-sozialwissenschaftliche-fakultat-fachbereich-wir",
       "name": "Wirtschafts- und Sozialwissenschaftliche Fakultät, Fachbereich Wirtschaftswissenschaft",
+      "type": "html",
+      "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
+      "selectable": true,
+      "hostLogo": "assets/source-logos/university-tuebingen.svg"
+    },
+    {
+      "id": "calendar-institut-fur-rechtsextremismusforschung",
+      "name": "Institut für Rechtsextremismusforschung",
       "type": "html",
       "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
       "selectable": true,
