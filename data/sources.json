@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:59:58+02:00",
+  "generatedAt": "2026-12-18T12:36:26+02:00",
   "sources": [
     {
       "id": "main-university-calendar",
@@ -717,6 +717,22 @@
     {
       "id": "calendar-institut-fur-rechtsextremismusforschung",
       "name": "Institut für Rechtsextremismusforschung",
+      "type": "html",
+      "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
+      "selectable": true,
+      "hostLogo": "assets/source-logos/university-tuebingen.svg"
+    },
+    {
+      "id": "calendar-botanischer-garten",
+      "name": "Botanischer Garten",
+      "type": "html",
+      "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
+      "selectable": true,
+      "hostLogo": "assets/source-logos/university-tuebingen.svg"
+    },
+    {
+      "id": "calendar-fachbereich-wirtschaftswissenschaft-wirtschafts-und-sozialwissen",
+      "name": "Fachbereich Wirtschaftswissenschaft, Wirtschafts- und Sozialwissenschaftliche Fakultät",
       "type": "html",
       "url": "https://uni-tuebingen.de/universitaet/campusleben/veranstaltungen/veranstaltungskalender/",
       "selectable": true,
